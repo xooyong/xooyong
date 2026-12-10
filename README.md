@@ -1,4 +1,4 @@
-<h2 align="center"> 👋 About Me 👋 </h2>
+<h2 align="center"> 👋 About Me </h2>
 
 <p>
   I received my B.S. in Software Engineering from Tech University of Korea.
@@ -8,20 +8,7 @@
 
 <br/>
 
-<p align="center">
-  <img
-    src="https://github-readme-stats-fast.vercel.app/api?username=xooyong&show_icons=true&theme=transparent&hide_border=true"
-    height="180"
-  />
-  <img
-    src="http://mazassumnida.wtf/api/v2/generate_badge?boj=dlwndyd"
-    height="180"
-  />
-</p>
-
-<br/>
-
-<h2 align="center"> 📚 Publications 📚 </h2>
+<h2 align="center"> 📚 Publications </h2>
 
 <h3>International</h3>
 
@@ -39,7 +26,7 @@
   </li>
 </ul>
 
-<h2 align="center"> 🔬 Research Experience 🔬 </h2>
+<h2 align="center"> 🔬 Research Experience </h2>
 
 <ul>
   <li>
@@ -148,9 +135,22 @@
   </tbody>
 </table>
 
-<h2 align="center"> 💻 Tech Stack 💻 </h2>
+<h2 align="center"> 💻 Tech Stack </h2>
 
 <p align="center">
   <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" />
   <img src="https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white" />
+</p>
+
+<br/>
+
+<p align="center">
+  <img
+    src="https://github-readme-stats-fast.vercel.app/api?username=xooyong&show_icons=true&theme=transparent&hide_border=true"
+    height="180"
+  />
+  <img
+    src="http://mazassumnida.wtf/api/v2/generate_badge?boj=dlwndyd"
+    height="180"
+  />
 </p>
