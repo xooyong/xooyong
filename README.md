@@ -65,7 +65,7 @@
   <tbody>
     <tr>
       <td align="center">💃</td>
-      <td><b>캡스톤 디자인</b><br/><sub>2026</sub></td>
+      <td><b>캡스톤 디자인</b><br/><sub>2026.10</sub></td>
       <td>AI 기반 K-pop 댄스 연습 보조 애플리케이션 개발</td>
       <td align="center">-</td>
       <td align="center">-</td>
