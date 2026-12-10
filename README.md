@@ -97,7 +97,7 @@
     <tr>
       <td align="center">🎯</td>
       <td><b>2025 Samsung Collegiate Programming Challenge: AI</b><br/><sub>2025.08</sub></td>
-      <td>사진과 선다형 질문을 이해하고 정답을 선택하는 Multi-modal Model 개발</td>
+      <td>사진과 선다형 질문을 이해하고 정답을 선택하는 멀티모달 모델 개발</td>
       <td align="center"><b>Top 6%</b><br/>16/242</td>
       <td align="center">
         <a href="https://dacon.io/competitions/official/236500/overview/description">🏆</a>
