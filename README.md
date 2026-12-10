@@ -1,10 +1,3 @@
-
-<div align="center">
-  <strong><em>Every effort is a step forward</em></strong>
-</div>
-
-<br/>
-
 <p align="center">
   <img
     src="https://github-readme-stats-fast.vercel.app/api?username=xooyong&show_icons=true&theme=transparent&hide_border=true"
