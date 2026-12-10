@@ -6,28 +6,6 @@
   My current research interests are Multimodal Learning, Video Understanding, and Large Language Models (LLMs).
 </p>
 
-<br/>
-
-<h2 align="center"> 📚 Publications </h2>
-
-<h3>International</h3>
-
-<ul>
-  <li>
-    <b></b><br/>
-    <i>(Under Review)</i>
-  </li>
-</ul>
-
-<h3>Domestic</h3>
-
-<ul>
-  <li>
-  </li>
-</ul>
-
-<h2 align="center"> 🔬 Research Experience </h2>
-
 <ul>
   <li>
     <b>Visual Intelligence and Generation Lab</b><br/>
@@ -43,6 +21,26 @@
     - 3D Reconstruction with NeRF and 3D Gaussian Splatting
   </li>
 </ul>
+
+<h2 align="center"> 📚 Publications </h2>
+
+<h3>International</h3>
+
+<ul>
+  <li>
+    <b>An</b><br/>
+    <i>(Under Review)</i>
+  </li>
+</ul>
+
+<h3>Domestic</h3>
+
+<ul>
+  <li>
+  </li>
+</ul>
+
+<h2 align="center"> 🔬 Research Experience </h2>
 
 <div align="center">
   <h2 style="border-bottom: 2px solid #2391d9; display: inline-block; padding-bottom: 5px;">🚀 Projects</h2>
@@ -141,8 +139,6 @@
   <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" />
   <img src="https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white" />
 </p>
-
-<br/>
 
 <p align="center">
   <img
