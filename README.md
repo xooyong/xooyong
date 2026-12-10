@@ -1,3 +1,13 @@
+<h2 align="center"> 👋 About Me 👋 </h2>
+
+<p>
+  I received my B.S. in Software Engineering from Tech University of Korea.
+  I was previously interested in 3D Vision, especially 3D Reconstruction and Generation.
+  My current research interests are Multimodal Learning, Video Understanding, and Large Language Models (LLMs).
+</p>
+
+<br/>
+
 <p align="center">
   <img
     src="https://github-readme-stats-fast.vercel.app/api?username=xooyong&show_icons=true&theme=transparent&hide_border=true"
