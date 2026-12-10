@@ -29,10 +29,6 @@
   </li>
 </ul>
 
-<div align="center">
-  <h2 style="border-bottom: 2px solid #2391d9; display: inline-block; padding-bottom: 5px;">🚀 Competition Projects</h2>
-</div>
-
 <h2 align="center"> 🔬 Research Experience 🔬 </h2>
 
 <ul>
@@ -50,6 +46,10 @@
     - 3D Reconstruction with NeRF and 3D Gaussian Splatting
   </li>
 </ul>
+
+<div align="center">
+  <h2 style="border-bottom: 2px solid #2391d9; display: inline-block; padding-bottom: 5px;">🚀 Competition Projects</h2>
+</div>
 
 <table align="center" style="width: 95%; margin: auto;">
   <thead>
