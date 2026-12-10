@@ -6,6 +6,8 @@
   My current research interests are Multimodal Learning, Video Understanding, and Large Language Models (LLMs).
 </p>
 
+<br/>
+
 <h2 align="center"> 🔬 Research Experience </h2>
 
 <ul>
@@ -24,6 +26,8 @@
   </li>
 </ul>
 
+<br/>
+
 <h2 align="center"> 📚 Publications </h2>
 
 <h3>International</h3>
@@ -41,6 +45,8 @@
   <li>
   </li>
 </ul>
+
+<br/>
 
 <div align="center">
   <h2 style="border-bottom: 2px solid #2391d9; display: inline-block; padding-bottom: 5px;">🚀 Projects</h2>
@@ -132,6 +138,8 @@
     </tr>
   </tbody>
 </table>
+
+<br/>
 
 <h2 align="center"> 💻 Tech Stack </h2>
 
