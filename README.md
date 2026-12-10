@@ -34,7 +34,7 @@
 
 <ul>
   <li>
-    <b>An</b><br/>
+    <b></b><br/>
     <i>(Under Review)</i>
   </li>
 </ul>
