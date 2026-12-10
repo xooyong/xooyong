@@ -36,8 +36,6 @@
   </li>
 </ul>
 
-<br/>
-
 <div align="center">
   <h2 style="border-bottom: 2px solid #2391d9; display: inline-block; padding-bottom: 5px;">🚀 Competition Projects</h2>
 </div>
