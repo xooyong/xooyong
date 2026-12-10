@@ -33,14 +33,14 @@
 
 <ul>
   <li>
-    <b>VIG Lab</b><br/>
+    <b>Visual Intelligence and Generation Lab</b><br/>
     Chung-Ang University (CAU) | Research Intern<br/>
     <sub>Jul. 2026 – Dec. 2026</sub><br/>
-    - 3D Editing
+    - 3D Editing and Multi-turn Editing
   </li>
   <br/>
   <li>
-    <b>IVL</b><br/>
+    <b>Intelligent Vision Lab</b><br/>
     Gwangju Institute of Science and Technology (GIST) | Research Intern<br/>
     <sub>Dec. 2025 – Mar. 2026</sub><br/>
     - 3D Reconstruction with NeRF and 3D Gaussian Splatting
