@@ -33,6 +33,24 @@
   <h2 style="border-bottom: 2px solid #2391d9; display: inline-block; padding-bottom: 5px;">🚀 Competition Projects</h2>
 </div>
 
+<h2 align="center"> 🔬 Research Experience 🔬 </h2>
+
+<ul>
+  <li>
+    <b>VIG Lab</b><br/>
+    Chung-Ang University (CAU) | Research Intern<br/>
+    <sub>Jul. 2026 – Dec. 2026</sub><br/>
+    - 3D Editing
+  </li>
+  <br/>
+  <li>
+    <b>IVL</b><br/>
+    Gwangju Institute of Science and Technology (GIST) | Research Intern<br/>
+    <sub>Dec. 2025 – Mar. 2026</sub><br/>
+    - 3D Reconstruction with NeRF and 3D Gaussian Splatting
+  </li>
+</ul>
+
 <table align="center" style="width: 95%; margin: auto;">
   <thead>
     <tr>
