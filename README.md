@@ -24,7 +24,7 @@
 
 <ul>
   <li>
-    <b>Anonymous paper</b><br/>
+    <b></b><br/>
     <i>(Under Review)</i>
   </li>
 </ul>
