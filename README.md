@@ -64,6 +64,14 @@
   </thead>
   <tbody>
     <tr>
+      <td align="center">💃</td>
+      <td><b>캡스톤 디자인</b><br/><sub>2026</sub></td>
+      <td>AI 기반 K-pop 댄스 연습 보조 애플리케이션 개발</td>
+      <td align="center">-</td>
+      <td align="center">-</td>
+      <td align="center">🏅우수상</td>
+    </tr>
+    <tr>
       <td align="center">👆</td>
       <td><b>토스 NEXT ML CHALLENGE: 광고 클릭 예측(CTR)</b><br/><sub>2025.10</sub></td>
       <td>광고 클릭 예측(CTR)</td>
