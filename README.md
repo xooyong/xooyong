@@ -23,6 +23,7 @@
     Gwangju Institute of Science and Technology (GIST) | Research Intern<br/>
     <sub>2025.12 - 2026.03</sub><br/>
     - 3D Reconstruction with NeRF and 3D Gaussian Splatting
+    - Image Restoration and Denoising
   </li>
 </ul>
 
