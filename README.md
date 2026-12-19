@@ -23,6 +23,7 @@ I am an M.S. student at the Data eXperience Lab (DXLab) at Sungkyunkwan Universi
     - 3D Reconstruction with NeRF and 3D Gaussian Splatting<br/>
     - Image Restoration and Denoising
   </li>
+  <br/>
   <li>
     <b>LG Aimers 5th</b><br/>
     <sub>2025.07 - 2026.09</sub><br/>
