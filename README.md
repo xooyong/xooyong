@@ -1,8 +1,7 @@
 <h2 align="center"> 👋 About Me </h2>
 
 <p>
-  I was previously interested in 3D Vision, especially 3D Reconstruction and Generation.
-  My current research interests are Multimodal Learning, Video Understanding, and Large Language Models (LLMs).
+  I majored in Software Engineering. My previous research focused on 3D Vision, particularly 3D Reconstruction and Generation. My current research interests include     Multimodal Learning, Video Understanding, and Large Language Models (LLMs).
 </p>
 
 <br/>
