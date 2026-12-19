@@ -34,6 +34,7 @@
 <ul>
   <li>
     <b>P2Edit: Plan-and-Preserve for Multi-turn 3D Gaussian Editing</b><br/>
+    <i>Juyong Lee, Sunjae yoon<sup>*</sup></i><br/>
     <i>(Under Review)</i>
   </li>
 </ul>
