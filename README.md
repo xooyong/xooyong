@@ -33,7 +33,7 @@
 
 <ul>
   <li>
-    <b></b><br/>
+    <b>P2Edit: Plan-and-Preserve for Multi-turn 3D Gaussian Editing</b><br/>
     <i>(Under Review)</i>
   </li>
 </ul>
