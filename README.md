@@ -165,3 +165,12 @@ I am an M.S. student at the Data eXperience Lab (DXLab) at Sungkyunkwan Universi
     height="180"
   />
 </p>
+
+<br/>
+
+<h2 align="center"> 📌 Others </h2>
+
+<ul>
+  <li>TOEIC 815</li>
+  <li>Engineer Information Processing (정보처리기사)</li>
+</ul>
