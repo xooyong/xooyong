@@ -38,7 +38,7 @@ I am an M.S. student at the Data eXperience Lab (DXLab) at Sungkyunkwan Universi
 
 <ul>
   <li>
-    <b>P2Edit: Plan-and-Preserve for Multi-turn 3D Gaussian Editing</b><br/>
+    <b>P2Edit: Planning and History-Guided Preservation for Multi-Turn 3D Gaussian Editing</b><br/>
     <i><b>Juyong Lee</b>, Sunjae Yoon<sup>*</sup></i><br/>
     <i>(Under Review)</i>
   </li>
