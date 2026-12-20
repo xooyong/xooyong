@@ -1,7 +1,7 @@
 <h2 align="center"> 👋 About Me </h2>
 
 <p>
-I am an M.S. student at the Data eXperience Lab (DXLab) at Sungkyunkwan University, advised by Prof. Eunil Park. I received my B.S. in Software Engineering from Tech University of Korea. My previous research focused on 3D Vision, particularly 3D Reconstruction and Generation. My current research interests are Multimodal Learning, Video Understanding, and Large Language Models (LLMs).
+I am an M.S. student at the Data eXperience Lab (DXLab) at Sungkyunkwan University, advised by Prof. Eunil Park. My previous research focused on 3D Vision, particularly 3D Reconstruction and Generation. My current research interests are Multimodal Learning, Video Understanding, and Large Language Models (LLMs).
 </p>
 
 <br/>
